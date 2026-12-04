@@ -74,6 +74,15 @@ main .wrap{padding-block:24px 80px;display:grid;gap:30px}
 details.rot{border:1px solid var(--linha);border-radius:8px;padding:8px 12px;background:var(--mist)}
 details.rot summary{cursor:pointer;font-weight:600;font-size:14px}
 details.rot p{margin:8px 0 2px;white-space:pre-wrap;color:#2a2e4d}
+.grav .ficha{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;margin:10px 0 4px;font-size:14px}
+.grav .ficha dt{font-weight:600;color:var(--slate)}.grav .ficha dd{margin:0}
+.grav .tomadas{margin:8px 0 10px;padding-left:0;list-style:none;display:grid;gap:10px}
+.grav .tomadas li{background:#fff;border:1px solid var(--linha);border-radius:8px;padding:8px 12px}
+.grav .tq{font-weight:700;font-size:13px;color:var(--blue);margin:0 !important}
+.grav .fala{font-size:15.5px;color:var(--ink) !important}
+.grav .leg{font-size:12.5px;color:var(--slate) !important;font-style:italic}
+.grav .broll{font-size:13px;color:#5b4520 !important}
+.grav-geral{margin-top:14px}
 .acoes{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
 .copiar{font-size:13px;padding:6px 10px}
 .aprov{display:grid;gap:8px;border-top:1px dashed var(--linha);padding-top:10px}
@@ -96,9 +105,9 @@ textarea{width:100%;min-height:64px;border:1px solid var(--linha);border-radius:
 <header class="topo"><div class="wrap">
   <div class="eyebrow">Infinity Tax &amp; Business Services · Instagram · conteúdo orgânico</div>
   <h1>Dezembro e janeiro, <span>post a post</span></h1>
-  <p class="intro">Aqui está tudo o que vai ao ar de 14/12/2026 a 31/01/2027: a arte pronta dos carrosséis e estáticos, o roteiro dos Reels (os vídeos vêm à parte), a data, a legenda e as hashtags. Os posts estão em inglês e esta página está em português. Toque em <b>Aprovado</b> ou em <b>Ajustar</b> e escreva o que mudar. Cada resposta é salva na hora e a NEXA já recebe; não precisa mandar nada.</p>
+  <p class="intro">Aqui está tudo o que vai ao ar de 14/12/2026 a 31/01/2027: a arte pronta dos carrosséis e estáticos, o roteiro de gravação de cada Reels, a data, o texto da publicação e as hashtags. Tudo em português, para os brasileiros que moram nos EUA; nos Reels, só a legenda do vídeo fica em inglês. Toque em <b>Aprovado</b> ou em <b>Ajustar</b> e escreva o que mudar. Cada resposta é salva na hora e a NEXA já recebe; não precisa mandar nada.</p>
   <label class="quem">Seu nome <input id="nome" autocomplete="name" maxlength="60" placeholder="Jean ou Jéssica"></label>
-  <div class="nums"><span>35 posts</span><span>14 carrosséis</span><span>14 Reels (vídeo à parte)</span><span>7 estáticos</span></div>
+  <div class="nums"><span>35 posts</span><span>14 carrosséis</span><span>14 Reels (roteiro de gravação)</span><span>7 estáticos</span></div>
 </div></header>
 
 <section class="estr" aria-labelledby="h-estr"><div class="wrap">
@@ -106,8 +115,9 @@ textarea{width:100%;min-height:64px;border:1px solid var(--linha);border-radius:
   <div class="meses"><article class="mes"><span class="sd-d">Dezembro · 14 a 31</span><h3>Fechar 2026 do jeito certo</h3><p>Dezembro é o mês em que os escritórios de contabilidade americanos mais vendem planejamento: quase tudo o que reduz o imposto de 2026 precisa acontecer até 31/12 (equipamento em uso, doações, 401(k) via folha, ITIN que vence). A estratégia é usar essa urgência real para mostrar a Infinity como quem enxerga o prazo antes do cliente. Abrimos com o checklist de fim de ano, trazemos as mudanças da nova lei (1099 de US$ 2.000, deduções de gorjeta, hora extra e 65+), falamos direto com o brasileiro (dividendos do Brasil com 10% retidos) e, no Natal e no Ano-Novo, a marca fala com o coração: Jean e Jéssica agradecendo e convidando para um 2027 organizado.</p><ul><li>Urgência de 31/12 (planejamento de fim de ano)</li><li>Mudanças da nova lei para 2026</li><li>Brasileiro nos EUA (Brasil + EUA)</li><li>Marca e proximidade (Natal / Ano-Novo)</li></ul></article><article class="mes"><span class="sd-d">Janeiro 2027</span><h3>Prepare-se para a temporada de impostos</h3><p>Janeiro é o mês da preparação: estimativa do 4º trimestre (15/01), W-2 e 1099 até 01/02, documentos para a declaração e a abertura do IRS no fim do mês. É quando o cliente decide com quem vai declarar, então o conteúdo alterna utilidade (checklists e calendário), dor (carta do IRS, preparador barato, livros bagunçados, golpes) e oferta (como funciona a temporada com a Infinity e os planos Start, Pro e Premium). Para o empresário: S-corp até 15/03, folha com os novos códigos de gorjeta e hora extra, BOI e obrigações da LLC. Para o brasileiro: Saída Definitiva até o fim de fevereiro, FBAR e renda do Brasil.</p><ul><li>Prazos de janeiro e fevereiro</li><li>Dores: IRS, golpes, livros, preparador barato</li><li>Decisões de empresa (S-corp, folha, 1099)</li><li>Oferta: planos e como a Infinity trabalha</li></ul></article></div>
   <div class="duas">
     <div class="caixa"><h3>O que os escritórios americanos estão postando agora</h3><ul class="lst"><li>Planejamento de fim de ano é o assunto nº 1 de dezembro nos perfis de contabilidade: checklists do que ainda dá para fazer até 31/12 (equipamento em uso, doações, aposentadoria via folha).</li><li>A nova lei (One Big Beautiful Bill) domina o conteúdo: dedução de gorjetas e horas extras, dedução extra para 65+, juros de carro novo, e o 1099-NEC que passa de US$ 600 para US$ 2.000.</li><li>Contas e golpes: o IRS está acabando com o cheque de restituição em papel, e os alertas de golpe (texto, DM, “taxa de BOI”) são dos posts com mais compartilhamento.</li><li>Janeiro gira em torno de prazos: 15/01 (estimativa do 4º tri), 01/02 (W-2 e 1099) e a abertura do IRS — com checklists de documentos para salvar.</li><li>Os escritórios que mais crescem mostram rosto: os sócios falando direto para a câmera em Reels curtos, com legenda, explicando uma regra por vídeo.</li><li>Para o público brasileiro: ITIN vencendo, Saída Definitiva, FBAR/FATCA e a nova retenção de 10% sobre dividendos pagos a quem mora fora do Brasil.</li></ul></div>
-    <div class="caixa"><h3>Como o calendário funciona</h3><ul class="lst"><li>Seg e sex: carrossel · ter e qui: Reels narrado (voz clonada do Jean ou da Jéssica, até 45 s) · qua: estático.</li><li>Toda capa de carrossel é motion (MP4 de 8 s) e começa já com a arte completa, sem fade-in.</li><li>Números conferidos nas fontes oficiais (IRS, FinCEN, Mass.gov e Receita Federal) em 03/12/2026.</li><li>Todo post leva o aviso: "Educational content. It does not replace individual tax advice."</li></ul></div>
+    <div class="caixa"><h3>Como o calendário funciona</h3><ul class="lst"><li>Público: brasileiros que moram nos EUA. Todos os posts em português.</li><li>Seg e sex: carrossel · ter e qui: Reels gravado pelo Jean ou pela Jéssica (até 45 s), falado em português e com legenda em inglês · qua: estático.</li><li>Toda capa de carrossel é motion (MP4 de 8 s) e começa já com a arte completa, sem fade-in.</li><li>Números conferidos nas fontes oficiais (IRS, FinCEN, Mass.gov e Receita Federal) em 03/12/2026.</li><li>Todo post leva o aviso: "Conteúdo educativo. Não substitui uma orientação tributária individual."</li></ul></div>
   </div>
+  <div class="caixa grav-geral"><h3>🎬 Como gravar os Reels (Jean e Jéssica)</h3><p style="margin:0">Cada Reels tem o roteiro de gravação no próprio card: onde gravar, a roupa, cada tomada com o enquadramento e a fala, e as imagens de apoio. Vale para todos:</p><ul class="lst"><li>Celular na vertical (9:16), câmera traseira, em 4K ou 1080p a 30 fps. Lente na altura dos olhos.</li><li>Luz de frente: virado para a janela ou com um ring light atrás do celular. Nada de janela atrás de você.</li><li>Microfone de lapela no celular. Desligue ar-condicionado, ventilador e notificações.</li><li>Olhe para a lente, não para a tela. Fale como numa conversa com um cliente, sem pressa.</li><li>Grave cada tomada 2 vezes. Antes de falar, espere 2 segundos parado; no fim, segure 2 segundos olhando para a câmera.</li><li>Errou? Não pare: respire, volte ao começo da frase e siga. A gente corta na edição.</li><li>Imagens de apoio: 5 a 8 segundos cada, câmera parada ou movimento lento. Nada de documento real com dados de cliente (SSN, nome, valores).</li><li>Mande tudo para a NEXA pelo Google Drive com o código do Reels no nome (ex.: R01_tomada1_a.mp4).</li></ul></div>
 </div></section>
 
 <div class="resumo"><div class="wrap">
@@ -184,7 +194,7 @@ textarea{width:100%;min-height:64px;border:1px solid var(--linha);border-radius:
     const reel = p.tipo === "Reels";
     const box = el("div", "arte" + (reel ? " reel" : ""));
     const tr = el("div", "trilho"); box.appendChild(tr);
-    if (!p.midia.length) { const s = el("div", "slide vazio"); s.appendChild(el("p", "", reel ? "🎬 Vídeo em produção · enviado à parte" : "")); tr.appendChild(s); }
+    if (!p.midia.length) { const s = el("div", "slide vazio"); s.appendChild(el("p", "", reel ? "🎬 Vídeo em produção · roteiro de gravação ao lado" : "")); tr.appendChild(s); }
     p.midia.forEach((m, i) => {
       const s = el("div", "slide");
       if (m.t === "v") {
@@ -214,11 +224,31 @@ textarea{width:100%;min-height:64px;border:1px solid var(--linha);border-radius:
     card.appendChild(midiaEl(p));
     const info = el("div", "info");
     const meta = el("div", "meta");
-    meta.appendChild(el("span", "tag " + p.tipo, p.tipo + (p.voz ? " · voz " + p.voz : "")));
+    meta.appendChild(el("span", "tag " + p.tipo, p.tipo + (p.voz ? " · " + p.voz + " grava" : "")));
     meta.appendChild(el("span", "", p.id + " · " + p.dia + (p.publico ? " · " + p.publico : "")));
     info.appendChild(meta);
     info.appendChild(el("h3", "", p.titulo));
-    if (p.roteiro) { const d = el("details", "rot"); d.appendChild(el("summary", "", "Roteiro da narração · voz " + p.voz + " (PT) e legenda (EN)")); d.appendChild(el("p", "", "🎙️ Narração em português: " + p.roteiro)); if (p.legenda) d.appendChild(el("p", "", "💬 Legenda em inglês: " + p.legenda)); info.appendChild(d); }
+    if (p.grav) {
+      const g = p.grav, d = el("details", "rot grav"); d.open = true;
+      d.appendChild(el("summary", "", "🎬 Roteiro de gravação · " + p.voz + " grava · cerca de " + g.duracao + " s"));
+      const ficha = el("dl", "ficha");
+      [["Onde gravar", g.local], ["Roupa", g.figurino], ["Texto na tela na abertura", g.gancho]].forEach(([k, v]) => { ficha.append(el("dt", "", k), el("dd", "", v)); });
+      d.appendChild(ficha);
+      const ol = el("ol", "tomadas");
+      g.tomadas.forEach((t, i) => {
+        const li = el("li");
+        li.appendChild(el("p", "tq", "Tomada " + (i + 1) + " · " + t.plano));
+        li.appendChild(el("p", "fala", "“" + t.fala + "”"));
+        li.appendChild(el("p", "leg", "Legenda do vídeo (EN): " + t.legenda));
+        if (t.broll) li.appendChild(el("p", "broll", "Imagens de apoio: " + t.broll));
+        ol.appendChild(li);
+      });
+      d.appendChild(ol);
+      const bt = el("button", "btn sec copiar", "Copiar roteiro de gravação");
+      bt.addEventListener("click", () => copiar([p.id + " · " + p.titulo + " · " + p.voz + " grava", "Onde: " + g.local, "Roupa: " + g.figurino, "Texto na tela: " + g.gancho, ""].concat(g.tomadas.map((t, i) => "TOMADA " + (i + 1) + " · " + t.plano + "\nFALA: " + t.fala + "\nAPOIO: " + t.broll + "\n")).join("\n")));
+      d.appendChild(bt);
+      info.appendChild(d);
+    }
     info.appendChild(el("p", "copy", p.copy));
     info.appendChild(el("p", "hash", p.hashtags));
     if (p.obs) info.appendChild(el("p", "obs", p.obs));
